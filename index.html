@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #020617; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <a href="#" class="text-xl font-bold text-violet-400">Matouš</a>
+        <div class="space-x-6">
+            <a href="#about" class="text-slate-300 hover:text-violet-400 transition">O mně</a>
+            <a href="#games" class="text-slate-300 hover:text-violet-400 transition">Hry</a>
+            <a href="#stats" class="text-slate-300 hover:text-violet-400 transition">Statistiky</a>
+            <a href="#contact" class="text-slate-300 hover:text-violet-400 transition">Kontakt</a>
+        </div>
+    </nav>
+
+    <header class="py-16 max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-6 text-violet-400 drop-shadow-[0_0_18px_rgba(167,139,250,0.35)]">Gaming portfolio</h2>
+            <p class="text-xl text-slate-400 leading-relaxed">Studuji IT v Brně a baví mě Linux a hry.</p>
+        </div>
+        <div class="space-y-4">
+            <img src="assets/zelda.avif" alt="Obrázek 1"
+                 class="w-full aspect-video object-cover rounded-xl border-2 border-slate-700 bg-slate-800/50"
+                 onerror="this.classList.add('opacity-30'); this.setAttribute('alt','Obrázek 1 — screenshot ze Zelda BOTW');">
+            <img src="assets/subnautica_hero.avif" alt="Obrázek 2"
+                 class="w-full aspect-video object-cover rounded-xl border-2 border-slate-700 bg-slate-800/50"
+                 onerror="this.classList.add('opacity-30'); this.setAttribute('alt','Obrázek 2 — Subnautica hero screenshot');">
+        </div>
+    </header>
+
+    <section id="about" class="py-16 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-bold mb-8 text-white">O mně</h3>
+            <p class="text-lg mb-8 text-slate-400 leading-relaxed">
+                Co mam o sobe napsat kdyz ani nevim co a nebo proc jsem? Moc slozity pozadavek na neco jako jsem ja.
+            </p>
+            
+            <h3 class="text-2xl font-bold mb-4 text-white">Dovednosti</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="px-4 py-2 bg-violet-500/10 text-violet-300 border border-violet-500/30 rounded-full">Python</span>
+                <span class="px-4 py-2 bg-violet-500/10 text-violet-300 border border-violet-500/30 rounded-full">Git</span>
+                <span class="px-4 py-2 bg-violet-500/10 text-violet-300 border border-violet-500/30 rounded-full">Linux</span>
+                <span class="px-4 py-2 bg-violet-500/10 text-violet-300 border border-violet-500/30 rounded-full">Windows</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="games" class="py-20 max-w-5xl mx-auto px-4">
+        <h3 class="text-3xl font-bold mb-12 text-center text-white">Moje Hry</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-6 bg-slate-900 rounded-xl border border-slate-800 hover:border-violet-500/50 transition">
+                <h4 class="text-xl font-bold mb-4 text-white">1. The Legend of Zelda : BOTW</h4>
+                <img src="assets/botw_progrss.jpg" alt="The Legend of Zelda: Breath of the Wild"
+                     class="w-full aspect-video object-cover rounded-lg border-2 border-slate-700 bg-slate-800/50 mb-4"
+                     onerror="this.classList.add('opacity-30'); this.setAttribute('alt','Zelda BOTW — screenshot z hraní');">
+                <div>
+                    <div class="flex justify-between text-sm mb-1 text-slate-400">
+                        <span>Postup</span>
+                        <span class="text-violet-400 font-medium">100%</span>
+                    </div>
+                    <div class="h-2.5 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full w-full bg-violet-500"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-6 bg-slate-900 rounded-xl border border-slate-800 hover:border-violet-500/50 transition">
+                <h4 class="text-xl font-bold mb-4 text-white">2. Subnautica</h4>
+                <img src="assets/subnautica.jpg" alt="Subnautica"
+                     class="w-full aspect-video object-cover rounded-lg border-2 border-slate-700 bg-slate-800/50 mb-4"
+                     onerror="this.classList.add('opacity-30'); this.setAttribute('alt','Subnautica — screenshot z hraní');">
+                <div>
+                    <div class="flex justify-between text-sm mb-1 text-slate-400">
+                        <span>Postup</span>
+                        <span class="text-violet-400 font-medium">100%</span>
+                    </div>
+                    <div class="h-2.5 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full w-full bg-violet-500"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <h3 class="text-3xl font-bold mb-12 text-center text-white">Herní statistiky</h3>
+
+            <!-- Stat Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl font-extrabold text-violet-400 mb-1">2 048h</div>
+                    <div class="text-sm text-slate-400">Celkově na Steamu</div>
+                </div>
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl font-extrabold text-violet-400 mb-1">1 180h</div>
+                    <div class="text-sm text-slate-400">WoT — nejvíce hraná</div>
+                </div>
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl font-extrabold text-violet-400 mb-1">96.7%</div>
+                    <div class="text-sm text-slate-400">Nejvyšší rating</div>
+                </div>
+            </div>
+
+            <!-- Top 10 Playtime Chart -->
+            <h4 class="text-xl font-bold mb-6 text-white">Top 10 her podle času</h4>
+            <div class="space-y-3 mb-10">
+                <!-- WoT -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">World of Tanks</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 100%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">1 180.6h</span>
+                </div>
+                <!-- Crosshair X -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Crosshair X</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 21.9%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">258.4h</span>
+                </div>
+                <!-- Subnautica -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Subnautica</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 9.8%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">116.3h</span>
+                </div>
+                <!-- Satisfactory -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Satisfactory</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 7.2%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">85.5h</span>
+                </div>
+                <!-- Sons of the Forest -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Sons of the Forest</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 7.0%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">82.6h</span>
+                </div>
+                <!-- Terraria -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Terraria</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 6.7%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">79.1h</span>
+                </div>
+                <!-- Sea of Thieves -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Sea of Thieves</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 6.4%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">76.0h</span>
+                </div>
+                <!-- Cyberpunk -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Cyberpunk 2077</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 6.3%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">74.5h</span>
+                </div>
+                <!-- Lethal Company -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">Lethal Company</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 6.3%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">74.3h</span>
+                </div>
+                <!-- WoT Blitz -->
+                <div class="flex items-center gap-3">
+                    <span class="text-sm text-slate-400 w-28 truncate">WoT Blitz</span>
+                    <div class="flex-1 h-6 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-violet-500 rounded-full" style="width: 5.9%"></div>
+                    </div>
+                    <span class="text-sm font-medium text-violet-300 w-16 text-right">69.8h</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-16 bg-slate-950 border-t border-slate-800 text-center">
+        <h3 class="text-2xl font-bold mb-6 text-white">Kontakt</h3>
+        <a href="https://github.com/Matousek67" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-3 px-6 py-3 bg-violet-500 hover:bg-violet-600 text-white font-medium rounded-lg transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.15-.255.15-.57v-2.16c-3.345.735-4.065-1.41-4.065-1.41-.555-1.41-1.35-1.785-1.35-1.785-1.11-.75.075-.735.075-.735 1.215.075 1.86 1.26 1.86 1.26 1.08 1.875 2.865 1.335 3.57.99.105-.765.42-1.29.78-1.59-2.73-.3-5.61-1.38-5.61-6.105 0-1.35.465-2.46 1.23-3.33-.12-.3-.54-1.56.12-3.27 0 0 1.02-.315 3.36 1.26 1.02-.285 2.115-.42 3.18-.42 1.065 0 2.145.135 3.18.42 2.34-1.575 3.36-1.26 3.36-1.26.66 1.71.24 2.97.12 3.27.765.87 1.23 1.98 1.23 3.33 0 4.74-2.88 5.79-5.625 6.09.45.39.84 1.11.84 2.235v3.315c0 .315.06.675.165.675C20.565 21.795 24 17.31 24 12 24 5.37 18.63 0 12 0z"></path>
+            </svg>
+            GitHub
+        </a>
+    </footer>
+</body>
+</html>
